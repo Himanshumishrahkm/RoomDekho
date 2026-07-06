@@ -1,4 +1,3 @@
-
 import Header from './component/header'
 
 const App = () => {
