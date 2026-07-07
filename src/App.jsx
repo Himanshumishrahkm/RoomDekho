@@ -1,4 +1,6 @@
-import Header from './component/header'
+import App2 from "./App2"
+import Login from "./component/Login"
+
 
 const App = () => {
 
@@ -6,16 +8,8 @@ const App = () => {
   
   return (
     <div>
-      <nav className='h-screen w-screen p-6 bg-gray-300 flex justify-center items-center '>
-        <div className='w-[calc(100%-30px)] h-[90vh]  bg-blue-200 flex flex-col'>
-
-        <Header/>
-
-        
-
-        </div>
-
-      </nav>
+      <Login/>
+      {/* <App2/> */}
     </div>
   )
 }
