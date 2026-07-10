@@ -25,7 +25,7 @@ const Header = () => {
 
   return (
     <>
-       <div className='h-19 w-full  p-4 bg-blue-400 flex justify-between items-center'>
+       <div className='h-19 w-full  p-4 bg-blue-300 flex justify-between items-center'>
 
           <div className='flex flex-row  items-center gap-5 '>
             <div className='h-13 w-10 '><House size={50} color="#4514b8" strokeWidth={3} /></div>

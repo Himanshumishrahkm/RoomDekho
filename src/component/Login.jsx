@@ -1,13 +1,21 @@
-import React, { useState } from 'react'
+import React, { useContext, useState } from 'react'
+import App2 from '../App2';
+import { AuthContext } from '../Context/AuthProvider';
 
 const Login = () => {
+    const {ActiveUser , login} = useContext(AuthContext);
 
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("")
 
-    const formHandler = (e)=>{
+    const formHandler = ()=>{
 
         console.log(email,password);
+
+        const match = login(email,password);
+        
+        console.log(match);
+
         setEmail("");
         setPassword("");
         

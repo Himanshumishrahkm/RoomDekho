@@ -1,0 +1,36 @@
+const users = [
+  {
+    email: "rahul@gmail.com",
+    password: "123",
+  },
+  {
+    email: "priya@gmail.com",
+    password: "123",
+  },
+  {
+    email: "arjun@gmail.com",
+    password: "123",
+  },
+  {
+    email: "neha@gmail.com",
+    password: "123",
+  },
+  {
+    email: "amit@gmail.com",
+    password: "123",
+  },
+];
+
+export const SetLocalStorage = ()=>{
+    localStorage.setItem("user",JSON.stringify(users));
+    
+}
+
+export const GetLocalUser = ()=>{
+
+    const User = JSON.parse(localStorage.getItem("user"));
+
+    return User;
+
+}
+    
