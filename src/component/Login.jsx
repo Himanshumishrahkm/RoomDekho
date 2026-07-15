@@ -10,11 +10,11 @@ const Login = () => {
 
     const formHandler = ()=>{
 
-        console.log(email,password);
+        
 
         const match = login(email,password);
         
-        console.log(match);
+        
 
         setEmail("");
         setPassword("");

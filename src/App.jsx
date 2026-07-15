@@ -8,6 +8,8 @@ import { AuthContext } from "./Context/AuthProvider"
 const App = () => {
 
   const {ActiveUser} = useContext(AuthContext);
+  
+  
 
   
 
@@ -18,8 +20,10 @@ const App = () => {
     
     <div>
 
-      
-         {ActiveUser ? <App2/> : <Login />}
+        {console.log(ActiveUser)}
+        {ActiveUser ? <App2/> : <Login />}
+
+         
       
       
       

@@ -17,6 +17,9 @@ const AuthProvider = ({children}) => {
         if(User)
         {
             setActiveUser(User);
+            
+            
+            
             return true;
 
         }
@@ -34,6 +37,7 @@ const AuthProvider = ({children}) => {
     
   return (
     <>
+        
         <AuthContext.Provider value={{ActiveUser , login}}>
             {children}
         </AuthContext.Provider>
